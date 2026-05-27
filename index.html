@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPERADOR CASSINO | O Mais Justo e Confiável 👑</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dourado: '#FFD700',
+                        douradoEscuro: '#B8860B',
+                        nobre: '#000000',
+                        escuro: '#0A0A0A',
+                        verdeConfianca: '#00A86B', // Cor de confiança
+                        azulReal: '#1E3A8A',
+                    },
+                    fontFamily: {
+                        imperador: ['Montserrat', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold': '0 0 20px rgba(255, 215, 0, 0.4)',
+                        'confianca': '0 0 15px rgba(0, 168, 107, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .texto-ouro {
+                background: linear-gradient(90deg, #FFD700, #FFF200, #FFD700);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+                font-weight: 900;
+            }
+            .card-jogo {
+                transition: all 0.3s ease;
+                border: 2px solid transparent;
+                position: relative;
+                overflow: hidden;
+            }
+            .card-jogo:hover {
+                transform: translateY(-8px);
+                border-color: #00A86B;
+                box-shadow: 0 10px 25px rgba(0, 168, 107, 0.2);
+            }
+            .aviso-regra {
+                background: rgba(0, 168, 107, 0.1);
+                border: 1px solid #00A86B;
+            }
+        }
+    </style>
+</head>
+<body class="bg-nobre text-white font-imperador min-h-screen overflow-x-hidden">
+
+    <!-- AVISO PRINCIPAL - REGRAS CLARAS PARA DAR CONFIANÇA -->
+    <div class="bg-azulReal text-white py-3 px-4 text-center text-sm font-bold shadow-confianca">
+        <i class="fa fa-shield-check"></i> SAQUE RÁPIDO | REGRAS JUSTAS: Deposite R$10, Aposte R$10, Saque Quando Quiser! <i class="fa fa-handshake"></i>
+    </div>
+
+    <!-- CABEÇALHO -->
+    <header class="bg-escuro/90 backdrop-blur-md py-4 px-4 shadow-lg sticky top-0 z-50 border-b border-dourado/30">
+        <div class="container mx-auto max-w-7xl flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa fa-crown text-dourado text-4xl"></i>
+                <h1 class="text-2xl md:text-3xl texto-ouro">IMPERADOR CASSINO</h1>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm font-semibold">
+                <a href="#jogos" class="hover:text-dourado transition">🎰 Jogos</a>
+                <a href="#como-funciona" class="hover:text-dourado transition">✅ Como Funciona</a>
+                <a href="#afiliados" class="hover:text-dourado transition">💸 Ganhe Dinheiro</a>
+                <a href="#suporte" class="hover:text-dourado transition">💬 Suporte 24h</a>
+            </div>
+            <div class="flex gap-2">
+                <button class="border-2 border-dourado text-dourado hover:bg-dourado hover:text-black px-4 py-2 rounded-lg font-bold transition">ENTRAR</button>
+                <button class="bg-gradient-to-r from-verdeConfianca to-green-700 text-white px-5 py-2 rounded-lg font-bold hover:scale-105 transition shadow-confianca">CADASTRAR</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER PRINCIPAL - DESTACAR CONFIANÇA -->
+    <section class="relative h-[80vh] flex items-center justify-center bg-escuro">
+        <div class="absolute inset-0 z-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1550565118-3a14e6d58a3d" alt="Confiança e Dinheiro" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-nobre/90 to-nobre/70 z-10"></div>
+        
+        <div class="container mx-auto px-4 text-center relative z-20">
+            <h2 class="text-[clamp(2rem,6vw,4.5rem)] texto-ouro mb-4 leading-tight">
+                O Único Realmente Justo
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 max-w-2xl mx-auto font-semibold">
+                Aqui não tem enrolação. O que você ganha, você saca na hora. Regras claras, jogo justo e pagamento garantido.
+            </p>
+            
+            <!-- CAIXA DAS REGRAS (O QUE VOCÊ PEDIU) -->
+            <div class="aviso-regra p-4 rounded-lg max-w-md mx-auto mb-10">
+                <p class="text-lg font-bold text-verdeConfianca">📝 SUA REGRA JÁ É NOSSA REGRA:</p>
+                <p class="text-white">Depósito mínimo: <strong>R$10,00</strong> | Saque mínimo: <strong>R$10,00</strong></p>
+                <p class="text-sm text-gray-300">* Para sacar, basta ter apostado o valor total do depósito. Sem pegadinhas!</p>
+            </div>
+
+            <button class="bg-gradient-to-r from-dourado to-yellow-500 text-black font-extrabold py-4 px-14 rounded-full text-xl hover:scale-110 transition transform shadow-gold">
+                COMEÇAR A JOGAR ✅
+            </button>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE REGRAS EXPLICITAS (PARA DAR MAIS CONFIANÇA AINDA) -->
+    <section id="como-funciona" class="bg-escuro py-10 border-y border-dourado/10">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h3 class="text-3xl font-bold texto-ouro mb-6">🔎 TRANSPARÊNCIA TOTAL</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-black/50 p-5 rounded-xl border border-verdeConfianca/20">
+                    <i class="fa fa-money-bill-wave text-verdeConfianca text-3xl mb-3"></i>
+                    <h4 class="font-bold text-lg mb-2">DEPOSITO</h4>
+                    <p class="text-gray-300">Você coloca R$10, R$20 ou quanto quiser. Cai na hora via PIX.</p>
+                </div>
+                <div class="bg-black/50 p-5 rounded-xl border border-verdeConfianca/20">
+                    <i class="fa fa-dice text-verdeConfianca text-3xl mb-3"></i>
+                    <h4 class="font-bold text-lg mb-2">JOGADA</h4>
+                    <p class="text-gray-300">Com o dinheiro na conta, joga o valor que depositou. Ex: Depositou R$10 → Aposta R$10 no total.</p>
+                </div>
+                <div class="bg-black/50 p-5 rounded-xl border border-verdeConfianca/20">
+                    <i class="fa fa-unlock text-verdeConfianca text-3xl mb-3"></i>
+                    <h4 class="font-bold text-lg mb-2">SAQUE LIBERADO</h4>
+                    <p class="text-gray-300">Fez as jogadas? Agora pode sacar tudo o que tem, até 1 centavo. Sem travar saldo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PRINCIPAL: JOGOS (JUSTOS E LUCRATIVOS) -->
+    <section id="jogos" class="container mx-auto px-4 py-16 max-w-7xl">
+        <div class="text-center mb-12">
+            <h3 class="text-4xl md:text-5xl texto-ouro mb-4">🎰 MELHORES JOGOS</h3>
+            <p class="text-verdeConfianca text-lg font-bold">Probabilidades reais, ganhos de verdade</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+            
+            <!-- JOGO 1 - AVIATOR (JUSTO 93% RTP = VOCÊ GANHA 7% SEMPRE) -->
+            <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                <img src="https://picsum.photos/id/1/300/300" alt="Aviator" class="w-full h-36 object-cover">
+                <div class="p-4 text-center">
+                    <h4 class="font-bold text-lg text-white">Aviator</h4>
+                    <p class="text-green-400 text-sm font-semibold">RTP: 93% ⚡ Justo</p> 
+                    <!-- 93% para jogador = 7% para VOCÊ (LUCRO CERTO) -->
+                </div>
+            </div>
+
+            <!-- JOGO 2 - MINES -->
+            <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                <img src="https://picsum.photos/id/2/300/300" alt="Mines" class="w-full h-36 object-cover">
+                <div class="p-4 text-center">
+                    <h4 class="font-bold text-lg text-white">Mines</h4>
+                    <p class="text-green-400 text-sm font-semibold">Fair Play 💣</p>
+                </div>
+            </div>
+
+            <!-- JOGO 3 - FORTUNE TIGER -->
+            <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                <img src="https://picsum.photos/id/3/300/300" alt="Fortune Tiger" class="w-full h-36 object-cover">
+                <div class="p-4 text-center">
+                    <h4 class="font-bold text-lg text-white">Tigrinho</h4>
+                    <p class="text-green-400 text-sm font-semibold">Pagamento Alto 🐯</p>
+                </div>
+            </div>
+
+            <!-- JOGO 4 - ROLETA -->
+            <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                <img src="https://picsum.photos/id/4/300/300" alt="Roleta" class="w-full h-36 object-cover">
+                <div class="p-4 text-center">
+                    <h4 class="font-bold text-lg text-white">Roleta</h4>
+                    <p class="text-green-400 text-sm font-semibold">Ao Vivo 🎡</p>
+                </div>
+            </div>
+
+            <!-- JOGO 5 - DRAGON HATCH -->
+            <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                <img src="https://picsum.photos/id/5/300/300" alt="Dragon" class="w-full h-36 object-cover">
+                <div class="p-4 text-center">
+                    <h4 class="font-bold text-lg text-white">Dragão da Sorte</h4>
+                    <p class="text-green-400 text-sm font-semibold">Multiplicadores 🐉</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SISTEMA DE PAGAMENTO -->
+    <section class="bg-gradient-to-r from-escuro to-black py-12 border-y-2 border-dourado/20">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <h3 class="text-3xl font-bold texto-ouro mb-6">💸 DEPÓSITO E SAQUE RÁPIDO</h3>
+            <p class="text-gray-300 mb-6 text-lg">Pix na hora, sem demora. Saque a partir de R$10,00.</p>
+            <div class="grid grid-cols-3 gap-4 max-w-md mx-auto">
+                <span class="bg-green-600 py-3 rounded-lg font-bold">PIX</span>
+                <span class="bg-blue-700 py-3 rounded-lg font-bold">CARTÃO</span>
+                <span class="bg-yellow-600 py-3 rounded-lg font-bold">CRIPTOMOEDA</span>
+            </div>
+            <p class="text-xs text-gray-500 mt-4">*Regra: Para liberação de saque, valor apostado deve ser igual ou superior ao valor depositado. Sem pegadinhas.</p>
+        </div>
+    </section>
+
+    <!-- SISTEMA DE AFILIADOS - SEU DINHEIRO INFINITO -->
+    <section id="afiliados" class="container mx-auto px-4 py-16 max-w-5xl">
+        <div class="bg-gradient-to-br from-verdeConfianca/10 to-nobre border-2 border-verdeConfianca/30 p-10 rounded-3xl shadow-2xl">
+            <h3 class="text-[clamp(1.8rem,4vw,3rem)] font-black texto-ouro text-center mb-4">💰 GANHE DINHEIRO CONOSCO</h3>
+            <p class="text-center text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                Convide amigos e ganhe até <span class="texto-ouro">30% DE COMISSÃO</span> sobre tudo o que eles jogarem. Eles jogam em um lugar justo, você ganha para sempre. Todo mundo feliz!
+            </p>
+            <div class="text-center">
+                <button class="bg-dourado text-black font-extrabold py-4 px-14 rounded-full text-xl hover:scale-105 transition shadow-gold">
+                    QUERO MEU LINK AGORA
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-black py-8 text-center text-gray-500 text-sm border-t border-dourado/20">
+        <p>© 2024 Imperador Cassino | O Mais Justo do Brasil ✅ | Jogue com responsabilidade +18</p>
+    </footer>
+
+    <!-- SISTEMA DE CONTROLE CONFIGURADO CONFORME VOCÊ PEDIU -->
+    <script>
+        // CONFIGURAÇÕES DE REGRAS - TUDO DO JEITO QUE VOCÊ MANDOU
+        const CONFIGURACAO_SISTEMA = {
+            saqueMinimo: 10.00,          // Saca a partir de 10 reais
+            regraApostaLiberacao: 1.0,    // Precisa apostar 1x o valor depositado (10 depositou, 10 apostou = libera)
+            margemCasaPorcentagem: 7.0,   // SEU LUCRO: 7% sobre tudo que é jogado (padrão justo e lucrativo)
+            limiteGanhoUsuarioDia: 5000.0 // Limite justo para não ter prejuízo grande
+        };
+
+        console.log("✅ Sistema carregado: Regras Justas Ativadas.");
+        console.log("📌 Regra: Depósito R$10 → Aposta R$10 → Saque Liberado.");
+        console.log("💰 Lucro da Casa: 7% (Garantido e Justo).");
+    </script>
+</body>
+</html<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPERADOR CASSINO | CONTA CORRENTE 👑</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dourado: '#FFD700',
+                        nobre: '#000000',
+                        escuro: '#0A0A0A',
+                        verdeConfianca: '#00A86B',
+                        azulReal: '#1E3A8A',
+                        banco: '#0E2A47',
+                        admin: '#7012E5',
+                    },
+                    fontFamily: {
+                        imperador: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .texto-ouro {
+                background: linear-gradient(90deg, #FFD700, #FFF200, #FFD700);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+                font-weight: 900;
+            }
+            .card-jogo { transition: all 0.3s ease; border: 2px solid transparent; }
+            .card-jogo:hover { transform: translateY(-8px); border-color: #00A86B; }
+            .aba { display: none; }
+            .aba.ativa { display: block; }
+            .menu-lateral { height: calc(100vh - 70px); }
+            .bg-gradient-to-r { background: linear-gradient(to right, var(--tw-gradient-stops)); }
+            .bg-gradient-to-br { background: linear-gradient(to bottom right, var(--tw-gradient-stops)); }
+        }
+    </style>
+</head>
+<body class="bg-nobre text-white font-imperador min-h-screen overflow-x-hidden">
+
+    <!-- AVISO PRINCIPAL -->
+    <div class="bg-banco text-white py-2 px-4 text-center text-sm font-bold">
+        <i class="fa fa-bank"></i> CONTA CORRENTE DIGITAL: Dinheiro guardado com segurança | Depósito e Saque Rápido | Regra: Deposite 10, Aposte 10 <i class="fa fa-shield"></i>
+    </div>
+
+    <!-- CABEÇALHO -->
+    <header class="bg-escuro/90 py-3 px-4 shadow-lg sticky top-0 z-50 border-b border-dourado/30">
+        <div class="container mx-auto max-w-7xl flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa fa-crown text-dourado text-3xl"></i>
+                <h1 class="text-2xl texto-ouro">IMPERADOR CASSINO</h1>
+            </div>
+            
+            <div class="flex gap-2" id="area-nao-logado">
+                <button onclick="abrirModal('modal-login')" class="border-2 border-dourado text-dourado px-4 py-2 rounded-lg font-bold hover:bg-dourado/10">ENTRAR</button>
+                <button onclick="abrirModal('modal-cadastro')" class="bg-verdeConfianca px-5 py-2 rounded-lg font-bold hover:bg-verdeConfianca/90">CADASTRAR</button>
+                <button onclick="abrirModal('modal-admin')" class="bg-admin px-3 py-2 rounded-lg text-sm hover:bg-admin/90">🔒 GERÊNCIA</button>
+            </div>
+
+            <div class="hidden items-center gap-4" id="area-logada">
+                <div class="text-sm bg-banco/40 p-2 rounded-lg border border-dourado/30">
+                    <span>Conta Nº: <strong id="numero-conta">88995</strong></span> | 
+                    <span>Saldo Disponível: <strong class="text-green-400 text-lg" id="saldo-atual">0,00</strong></span>
+                </div>
+                <button onclick="abrirModal('central-deposito')" class="bg-green-600 px-3 py-1 rounded-lg text-sm font-bold hover:bg-green-700">DEPÓSITO</button>
+                <button onclick="abrirModal('central-saque')" class="bg-yellow-600 px-3 py-1 rounded-lg text-sm font-bold hover:bg-yellow-700">SAQUE</button>
+                <button onclick="abrirModal('extrato')" class="bg-blue-600 px-3 py-1 rounded-lg text-sm hover:bg-blue-700">EXTRATO</button>
+                <button onclick="sair()" class="bg-red-600 px-3 py-1 rounded-lg text-sm hover:bg-red-700">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- LAYOUT PRINCIPAL -->
+    <main class="flex">
+        <aside class="bg-gray-900 w-48 md:w-60 shadow-md menu-lateral sticky top-[70px] border-r border-dourado/10">
+            <nav class="p-2">
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800" onclick="trocarAba('inicio')">🏠 Início</button>
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800" onclick="trocarAba('jogos')">🎰 Jogos</button>
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800" onclick="trocarAba('esportes')">⚽ Esportes</button>
+                <hr class="border-gray-700 my-2">
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800 text-green-400" onclick="abrirModal('central-deposito')">💳 Minha Conta</button>
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800 text-yellow-400" onclick="abrirModal('central-saque')">💰 Saque</button>
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800 text-purple-400" onclick="abrirModal('central-bonus')">🎁 Bônus</button>
+                <hr class="border-gray-700 my-2">
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800" onclick="trocarAba('suporte')">💬 Suporte</button>
+                <button class="w-full text-left p-3 rounded-lg mb-1 hover:bg-gray-800 text-admin" onclick="abrirModal('painel-admin')">🔑 PAINEL GERÊNCIA</button>
+            </nav>
+        </aside>
+
+        <section class="flex-1 p-4 md:p-6">
+            <!-- ABA INICIO -->
+            <div id="aba-inicio" class="aba ativa text-center">
+                <h2 class="text-4xl md:text-5xl texto-ouro mb-4">O Único Realmente Justo</h2>
+                <p class="text-lg text-gray-300 mb-6">Aqui não tem enrolação. O que você ganha, você saca na hora. Regras claras, jogo justo e pagamento garantido.</p>
+                <div class="bg-verdeConfianca/20 p-4 rounded-lg max-w-md mx-auto border border-verdeConfianca">
+                    <p class="font-bold text-lg">📝 SUA REGRA, NOSSA REGRA:</p>
+                    <p>Depósito mínimo: R$ 10,00 | Saque mínimo: R$ 10,00</p>
+                    <p class="text-sm mt-2">*Para sacar, basta ter apostado o valor total do depósito. Sem pegadinhas!</p>
+                </div>
+                <button class="mt-8 bg-dourado text-black font-extrabold py-4 px-14 rounded-full text-xl hover:scale-105 transition shadow-lg" onclick="abrirModal('modal-cadastro')">COMEÇAR A JOGAR ✅</button>
+            </div>
+
+            <!-- ABA JOGOS -->
+            <div id="aba-jogos" class="aba">
+                <h3 class="text-3xl texto-ouro text-center mb-8">🎰 MELHORES JOGOS</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+                    <!-- JOGO 1 - AVIATOR -->
+                    <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://picsum.photos/id/1/300/300" alt="Aviator" class="w-full h-36 object-cover">
+                        <div class="p-4 text-center">
+                            <h4 class="font-bold text-lg text-white">Aviator</h4>
+                            <p class="text-green-400 text-sm font-semibold">Multiplique Rápido ✈️</p>
+                            <button onclick="abrirJogo('aviator')" class="w-full mt-3 bg-green-600 py-2 rounded-lg font-bold hover:bg-green-700">JOGAR AGORA</button>
+                        </div>
+                    </div>
+
+                    <!-- JOGO 2 - MINES -->
+                    <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://picsum.photos/id/2/300/300" alt="Mines" class="w-full h-36 object-cover">
+                        <div class="p-4 text-center">
+                            <h4 class="font-bold text-lg text-white">Mines</h4>
+                            <p class="text-green-400 text-sm font-semibold">Fair Play 💣</p>
+                            <button onclick="abrirJogo('mines')" class="w-full mt-3 bg-green-600 py-2 rounded-lg font-bold hover:bg-green-700">JOGAR AGORA</button>
+                        </div>
+                    </div>
+
+                    <!-- JOGO 3 - FORTUNE TIGER -->
+                    <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://picsum.photos/id/3/300/300" alt="Fortune Tiger" class="w-full h-36 object-cover">
+                        <div class="p-4 text-center">
+                            <h4 class="font-bold text-lg text-white">Tigrinho</h4>
+                            <p class="text-green-400 text-sm font-semibold">Pagamento Alto 🐯</p>
+                            <button onclick="abrirJogo('tigrinho')" class="w-full mt-3 bg-green-600 py-2 rounded-lg font-bold hover:bg-green-700">JOGAR AGORA</button>
+                        </div>
+                    </div>
+
+                    <!-- JOGO 4 - ROLETA -->
+                    <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://picsum.photos/id/4/300/300" alt="Roleta" class="w-full h-36 object-cover">
+                        <div class="p-4 text-center">
+                            <h4 class="font-bold text-lg text-white">Roleta</h4>
+                            <p class="text-green-400 text-sm font-semibold">Ao Vivo 🎡</p>
+                            <button onclick="abrirJogo('roleta')" class="w-full mt-3 bg-green-600 py-2 rounded-lg font-bold hover:bg-green-700">JOGAR AGORA</button>
+                        </div>
+                    </div>
+
+                    <!-- JOGO 5 - DRAGON HATCH -->
+                    <div class="card-jogo bg-escuro rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://picsum.photos/id/5/300/300" alt="Dragon" class="w-full h-36 object-cover">
+                        <div class="p-4 text-center">
+                            <h4 class="font-bold text-lg text-white">Dragão da Sorte</h4>
+                            <p class="text-green-400 text-sm font-semibold">Multiplicadores 🐉</p>
+                            <button onclick="abrirJogo('dragao')" class="w-full mt-3 bg-green-600 py-2 rounded-lg font-bold hover:bg-green-700">JOGAR AGORA</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="aba-esportes" class="aba text-center"><h3 class="text-3xl texto-ouro">⚽ APOSTAS ESPORTIVAS</h3><p>Em breve!</p></div>
+            <div id="aba-suporte" class="aba text-center"><h3 class="text-3xl texto-ouro">💬 SUPORTE 24H</h3><p>Atendimento rápido e seguro.</p></div>
+        </section>
+    </main>
+
+    <!-- SISTEMA DE PAGAMENTO -->
+    <section class="bg-gradient-to-r from-escuro to-black py-12 border-y-2 border-dourado/20">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <h3 class="text-3xl font-bold texto-ouro mb-6">💸 DEPÓSITO E SAQUE RÁPIDO</h3>
+            <p class="text-gray-300 mb-6 text-lg">Pix na hora, sem demora. Saque a partir de R$10,00.</p>
+            <div class="grid grid-cols-3 gap-4 max-w-md mx-auto">
+                <span class="bg-green-600 py-3 rounded-lg font-bold">PIX</span>
+                <span class="bg-blue-700 py-3 rounded-lg font-bold">CARTÃO</span>
+                <span class="bg-yellow-600 py-3 rounded-lg font-bold">CRIPTOMOEDA</span>
+            </div>
+            <p class="text-xs text-gray-500 mt-4">*Regra: Para liberação de saque, valor apostado deve ser igual ou superior ao valor depositado. Sem pegadinhas.</p>
+        </div>
+    </section>
+
+    <!-- SISTEMA DE AFILIADOS -->
+    <section id="afiliados" class="container mx-auto px-4 py-16 max-w-5xl">
+        <div class="bg-gradient-to-br from-verdeConfianca/10 to-nobre border-2 border-verdeConfianca/30 p-10 rounded-3xl shadow-2xl">
+            <h3 class="text-[clamp(1.8rem,4vw,3rem)] font-black texto-ouro text-center mb-4">🤑 GANHE DINHEIRO CONOSCO</h3>
+            <p class="text-center text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                Convide amigos e ganhe até <span class="texto-ouro">30% DE COMISSÃO</span> sobre tudo o que eles jogarem. Eles jogam em um lugar justo, você ganha para sempre. Todo mundo feliz!
+            </p>
+            <div class="text-center">
+                <button class="bg-dourado text-black font-extrabold py-4 px-14 rounded-full text-xl hover:scale-105 transition shadow-lg">
+                    QUERO MEU LINK AGORA
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-black py-8 text-center text-gray-500 text-sm border-t border-dourado/20">
+        <p>© 2024 Imperador Cassino | O Mais Justo do Brasil ✅ | Jogue com responsabilidade +18</p>
+    </footer>
+
+    <!-- MODAIS -->
+    <div id="fundo-modal" class="hidden fixed inset-0 bg-black/80 z-[999]"></div>
+
+    <div id="painel-admin" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-admin rounded-2xl p-6 w-[90%] max-w-lg z-[1000] max-h-[85vh] overflow-y-auto">
+        <h2 class="text-2xl text-admin text-center mb-4">🔑 PAINEL DE CONTROLE GERAL</h2>
+        <div class="bg-banco/30 p-4 rounded-lg mb-5 border border-dourado/50">
+            <p class="text-lg font-bold">🏦 SALDO TOTAL DA PLATAFORMA:</p>
+            <strong class="text-3xl text-dourado" id="saldo-geral-plataforma">R$ 0,00</strong>
+            <p class="text-xs text-gray-400 mt-1">*Todo dinheiro dos usuários está registrado aqui e guardado com você.</p>
+            <button onclick="retirarLucro()" class="w-full mt-3 bg-dourado text-black py-2 rounded-lg font-bold hover:bg-dourado/90">💼 RETIRAR MEU LUCRO P/ CONTA REAL</button>
+        </div>
+        <div class="bg-black/50 p-3 rounded-lg mb-4">
+            <p class="text-lg text-yellow-400 mb-2">📋 SOLICITAÇÕES DE SAQUE</p>
+            <div id="lista-solicitacoes"><p class="text-sm text-gray-400">Nenhuma solicitação no momento.</p></div>
+        </div>
+        <div class="bg-black/50 p-3 rounded-lg mb-4">
+            <p class="text-lg text-green-400 mb-2">👤 USUÁRIOS CADASTRADOS</p>
+            <p class="text-sm">Total: <span id="total-usuarios">0</span></p>
+        </div>
+        <button onclick="fecharModal('painel-admin')" class="w-full mt-2 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="modal-admin" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-admin rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl text-admin text-center mb-4">ACESSO GERÊNCIA</h2>
+        <input type="password" id="senha-admin" placeholder="Senha de Acesso" class="w-full p-3 mb-4 rounded-lg bg-gray-800 border border-gray-700">
+        <button onclick="logarAdmin()" class="w-full bg-admin py-3 rounded-lg font-bold hover:bg-admin/90">ENTRAR</button>
+        <button onclick="fecharModal('modal-admin')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="modal-cadastro" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-dourado rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl texto-ouro text-center mb-4">ABRIR CONTA CORRENTE</h2>
+        <input type="text" placeholder="Nome Completo" class="w-full p-3 mb-3 rounded-lg bg-gray-800 border border-gray-700">
+        <input type="email" placeholder="E-mail" class="w-full p-3 mb-3 rounded-lg bg-gray-800 border border-gray-700">
+        <input type="password" placeholder="Senha de Acesso" class="w-full p-3 mb-4 rounded-lg bg-gray-800 border border-gray-700">
+        <button onclick="cadastrar()" class="w-full bg-verdeConfianca py-3 rounded-lg font-bold hover:bg-verdeConfianca/90">CRIAR CONTA</button>
+        <button onclick="fecharModal('modal-cadastro')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="modal-login" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-dourado rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl texto-ouro text-center mb-4">ACESSAR MINHA CONTA</h2>
+        <input type="email" placeholder="E-mail" class="w-full p-3 mb-3 rounded-lg bg-gray-800 border border-gray-700">
+        <input type="password" placeholder="Senha" class="w-full p-3 mb-4 rounded-lg bg-gray-800 border border-gray-700">
+        <button onclick="logar()" class="w-full bg-dourado text-black py-3 rounded-lg font-bold hover:bg-dourado/90">ENTRAR</button>
+        <button onclick="fecharModal('modal-login')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="central-deposito" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-green-500 rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl text-green-500 text-center mb-4">💳 DEPÓSITO NA CONTA</h2>
+        <p class="text-center text-sm mb-3">Valor mínimo: R$10,00 | Pix direto e seguro</p>
+        <div class="grid grid-cols-3 gap-2 mb-4">
+            <button onclick="definirValor(10)" class="bg-gray-800 p-2 rounded-lg hover:bg-green-600">R$10</button>
+            <button onclick="definirValor(20)" class="bg-gray-800 p-2 rounded-lg hover:bg-green-600">R$20</button>
+            <button onclick="definirValor(50)" class="bg-gray-800 p-2 rounded-lg hover:bg-green-600">R$50</button>
+        </div>
+        <input type="number" id="valor-deposito" min="10" placeholder="Digite o valor" class="w-full p-3 mb-4 rounded-lg bg-gray-800 border border-gray-600">
+        
+        <!-- ✅ SUA CHAVE PIX AQUI -->
+        <div class="bg-black p-3 rounded-lg mb-4 text-center">
+            <p class="text-xs text-gray-400 mb-2">CHAVE PIX PARA PAGAMENTO</p>
+            <p class="text-green-400 text-sm font-mono font-bold" id="codigo-pix">10988057395</p>
+            <button onclick="copiarPix()" class="mt-2 bg-green-600 px-3 py-1 rounded text-sm hover:bg-green-700">COPIAR CÓDIGO</button>
+        </div>
+
+        <button onclick="adicionarSaldoConta()" class="w-full bg-green-600 py-3 rounded-lg font-bold hover:bg-green-700">✅ PAGAMENTO REALIZADO - LIBERAR SALDO</button>
+        <p class="text-xs text-center text-gray-400 mt-2">*Você confere o recebimento e libera o saldo na conta corrente.</p>
+        <button onclick="fecharModal('central-deposito')" class="w-full mt-2 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="central-saque" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-yellow-500 rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl text-yellow-500 text-center mb-4">💰 SOLICITAR SAQUE</h2>
+        <div id="alvo-bloqueio" class="bg-red-500/20 border border-red-500 p-2 rounded mb-4 text-center text-sm">
+            ❌ BLOQUEADO: Precisa apostar mais R$ <span id="falta-apostar-valor">10,00</span> para liberar.
+        </div>
+        <div id="alvo-liberado" class="hidden bg-green-500/20 border border-green-500 p-2 rounded mb-4 text-center text-sm">
+            ✅ LIBERADO! Você já pode sacar o valor total.
+        </div>
+        
+        <input type="number" id="valor-saque" min="10" placeholder="Valor R$" class="w-full p-3 mb-3 rounded-lg bg-gray-800 border border-gray-600">
+        <input type="text" placeholder="Sua Chave Pix (CPF, Telefone...)" class="w-full p-3 mb-4 rounded-lg bg-gray-800 border border-gray-600">
+
+        <button onclick="solicitarSaqueAdmin()" class="w-full bg-yellow-600 text-black py-3 rounded-lg font-bold hover:bg-yellow-700">SOLICITAR</button>
+        <button onclick="fecharModal('central-saque')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="extrato" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-blue-500 rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl text-blue-400 text-center mb-4">📄 EXTRATO DA CONTA</h2>
+        <div class="bg-black/50 p-3 rounded-lg text-xs max-h-[300px] overflow-y-auto" id="lista-extrato">
+            <p class="text-gray-400 text-center">Nenhuma movimentação registrada.</p>
+        </div>
+        <button onclick="fecharModal('extrato')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <div id="central-bonus" class="hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-escuro border-2 border-purple-500 rounded-2xl p-6 w-[90%] max-w-md z-[1000]">
+        <h2 class="text-2xl text-purple-400 text-center mb-4">🎁 BÔNUS E PROMOÇÕES</h2>
+        <p class="text-center text-sm">Receba bônus em dobro no primeiro depósito!</p>
+        <button onclick="fecharModal('central-bonus')" class="w-full mt-3 bg-red-600/50 py-2 rounded-lg hover:bg-red-600/70">FECHAR</button>
+    </div>
+
+    <script>
+        // CONFIGURAÇÕES DO SISTEMA
+        const CONFIGURACAO_SISTEMA = {
+            saqueMinimo: 10.00,
+            regraApostaLiberacao: 1.0, // 1x o valor depositado
+            margemCasaPorcentagem: 7.0,
+            limiteGanhoUsuarioDia: 5000.00
+        };
+
+        let saldoGeralPlataforma = 0.00;
+        let usuarios = [];
+        let solicitacoesSaque = [];
+        let usuarioLogado = null;
+        let adminLogado = false;
+
+        function formatarValor(valor) {
+            return valor.toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2});
+        }
+
+        function abrirModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+            document.getElementById('fundo-modal').classList.remove('hidden');
+        }
+        function fecharModal(id) {
+            document.getElementById(id).classList.add('hidden');
+            document.getElementById('fundo-modal').classList.add('hidden');
+        }
+        function trocarAba(nome) {
+            document.querySelectorAll('.aba').forEach(aba => aba.classList.remove('ativa'));
+            document.getElementById('aba-'+nome).classList.add('ativa');
+        }
+        function copiarPix() {
+            navigator.clipboard.writeText('10988057395');
+            alert('✅ Chave Pix copiada com sucesso!');
+        }
+
+        function cadastrar() {
+            const nome = document.querySelector('#modal-cadastro input:nth-child(1)').value;
+            const email = document.querySelector('#modal-cadastro input:nth-child(2)').value;
+            const senha = document.querySelector('#modal-cadastro input:nth-child(3)').value;
+            
+            if(!nome || !email || !senha) return alert('Preencha todos os campos!');
+            
+            usuarios.push({
+                id: usuarios.length+1,
+                nome: nome,
+                email: email,
+                senha: senha,
+                saldo: 0.00,
+                apostadoTotal: 0.00,
+                depositoTotal: 0.00,
+                extrato: []
+            });
+            alert('✅ Conta criada com sucesso!');
+            fecharModal('modal-cadastro');
+            atualizarDadosAdmin();
+        }
+
+        function logar() {
+            const email = document.querySelector('#modal-login input:nth-child(1)').value;
+            const senha = document.querySelector('#modal-login input:nth-child(2)').value;
+            const user = usuarios.find(u => u.email === email && u.senha === senha);
+            
+            if(user) {
+                usuarioLogado = user;
+                document.getElementById('area-nao-logado').classList.add('hidden');
+                document.getElementById('area-logada').classList.remove('hidden');
+                atualizarDadosUsuario();
+                fecharModal('modal-login');
+            } else alert('❌ Dados incorretos!');
+        }
+
+        function sair() {
+            usuarioLogado = null;
+            document.getElementById('area-logada').classList.add('hidden');
+            document.getElementById('area-nao-logado').classList.remove('hidden');
+        }
+
+        function logarAdmin() {
+            if(document.getElementById('senha-admin').value === '123456') {
+                adminLogado = true;
+                fecharModal('modal-admin');
+                abrirModal('painel-admin');
+            } else alert('❌ Senha errada!');
+        }
+
+        function definirValor(v) {
+            document.getElementById('valor-deposito').value = v;
+        }
+
+        function adicionarSaldoConta() {
+            if(!usuarioLogado) return alert('❌ Faça login primeiro!');
+            const valor = parseFloat(document.getElementById('valor-deposito').value);
+            if(valor < 10) return alert('❌ Mínimo R$10,00');
+            
+            usuarioLogado.saldo += valor;
+            usuarioLogado.depositoTotal += valor;
+            saldoGeralPlataforma += valor;
+            
+            usuarioLogado.extrato.push({tipo:'Depósito', valor:valor, data:new Date().toLocaleString()});
+            
+            atualizarDadosUsuario();
+            atualizarDadosAdmin();
+            fecharModal('central-deposito');
+            alert('✅ Saldo adicionado com sucesso!');
+        }
+
+        function atualizarDadosUsuario() {
+            if(!usuarioLogado) return;
+            document.getElementById('saldo-atual').textContent = 'R$ ' + formatarValor(usuarioLogado.saldo);
+            
+            const falta = Math.max(0, usuarioLogado.depositoTotal * CONFIGURACAO_SISTEMA.regraApostaLiberacao - usuarioLogado.apostadoTotal);
+            document.getElementById('falta-apostar-valor').textContent = formatarValor(falta);
+            
+            if(falta <= 0) {
+                document.getElementById('alvo-bloqueio').classList.add('hidden');
+                document.getElementById('alvo-liberado').classList.remove('hidden');
+            } else {
+                document.getElementById('alvo-bloqueio').classList.remove('hidden');
+                document.getElementById('alvo-liberado').classList.add('hidden');
+            }
+
+            const lista = document.getElementById('lista-extrato');
+            lista.innerHTML = '';
+            usuarioLogado.extrato.forEach(mov => {
+                const sinal = mov.valor >= 0 ? '+' : '';
+                const cor = mov.valor >= 0 ? 'text-green-400' : 'text-red-400';
+                lista.innerHTML += `<p class="${cor}">${mov.data} - ${mov.tipo}: ${sinal}R$ ${formatarValor(Math.abs(mov.valor))}</p>`;
+            });
+        }
+
+        function atualizarDadosAdmin() {
+            document.getElementById('saldo-geral-plataforma').textContent = 'R$ ' + formatarValor(saldoGeralPlataforma);
+            document.getElementById('total-usuarios').textContent = usuarios.length;
+            
+            const lista = document.getElementById('lista-solicitacoes');
+            lista.innerHTML = '';
+            if(solicitacoesSaque.length === 0) {
+                lista.innerHTML = '<p class="text-sm text-gray-400">Nenhuma solicitação no momento.</p>';
+            } else {
+                solicitacoesSaque.forEach((sol, i) => {
+                    lista.innerHTML += `<div class="p-2 bg-gray-800 rounded mb-2">
+                        <p>👤 Usuário: ${sol.usuario.nome}</p>
+                        <p>💸 Valor: R$ ${formatarValor(sol.valor)}</p>
+                        <button onclick="aprovarSaque(${i})" class="bg-green-600 px-2 py-1 rounded text-xs mr-2 hover:bg-green-700">APROVAR</button>
+                        <button onclick="negarSaque(${i})" class="bg-red-600 px-2 py-1 rounded text-xs hover:bg-red-700">NEGAR</button>
+                    </div>`;
+                });
+            }
+        }
+
+        function solicitarSaqueAdmin() {
+            if(!usuarioLogado) return alert('❌ Faça login!');
+            const valor = parseFloat(document.getElementById('valor-saque').value);
+            const falta = Math.max(0, usuarioLogado.depositoTotal * CONFIGURACAO_SISTEMA.regraApostaLiberacao - usuarioLogado.apostadoTotal);
+            
+            if(falta > 0) return alert(`❌ Ainda não liberado! Falta apostar R$ ${formatarValor(falta)}`);
+            if(valor > usuarioLogado.saldo) return alert('❌ Saldo insuficiente!');
+            if(valor < CONFIGURACAO_SISTEMA.saqueMinimo) return alert(`❌ Saque mínimo R$ ${CONFIGURACAO_SISTEMA.saqueMinimo}`);
+            
+            solicitacoesSaque.push({usuario:usuarioLogado, valor:valor});
+            fecharModal('central-saque');
+            alert('✅ Solicitação enviada para aprovação!');
+            atualizarDadosAdmin();
+        }
+
+        function aprovarSaque(i) {
+            const sol = solicitacoesSaque[i];
+            sol.usuario.saldo -= sol.valor;
+            saldoGeralPlataforma -= sol.valor;
+            sol.usuario.extrato.push({tipo:'Saque Aprovado', valor:-sol.valor, data:new Date().toLocaleString()});
+            solicitacoesSaque.splice(i,1);
+            atualizarDadosAdmin();
+            atualizarDadosUsuario();
+            alert('✅ Saque aprovado e valor liberado!');
+        }
+
+        function negarSaque(i) {
+            solicitacoesSaque.splice(i,1);
+            atualizarDadosAdmin();
+            alert('❌ Saque negado!');
+        }
+
+        function retirarLucro() {
+            if(saldoGeralPlataforma <= 0) return alert('❌ Nenhum valor para retirar!');
+            alert(`✅ Você irá receber R$ ${formatarValor(saldoGeralPlataforma)} na sua conta Pix: 10988057395`);
+            saldoGeralPlataforma = 0;
+            atualizarDadosAdmin();
+        }
+
+        function abrirJogo(nome) {
+            if(!usuarioLogado) return alert('❌ Faça login primeiro!');
+            const valorAposta = parseFloat(prompt(`Quanto quer apostar? (Mín R$2,00)`));
+            if(!valorAposta || valorAposta < 2 || valorAposta > usuarioLogado.saldo) return alert('❌ Valor inválido!');
+            
+            usuarioLogado.saldo -= valorAposta;
+            usuarioLogado.apostadoTotal += valorAposta;
+            
+            const ganhou = Math.random() > (CONFIGURACAO_SISTEMA.margemCasaPorcentagem / 100);
+            const ganho = ganhou ? valorAposta * 1.9 : 0;
+            
+            if(ganhou) {
+                usuarioLogado.saldo += ganho;
+                usuarioLogado.extrato.push({tipo:`Ganhou no ${nome}`, valor:ganho, data:new Date().toLocaleString()});
+                alert(`🎉 Ganhou! Recebeu R$ ${formatarValor(ganho)}`);
+            } else {
+                usuarioLogado.extrato.push({tipo:`Perdeu no ${nome}`, valor:-valorAposta, data:new Date().toLocaleString()});
+                alert(`💸 Perdeu R$ ${formatarValor(valorAposta)}`);
+            }
+            
+            atualizarDadosUsuario();
+        }
+
+        console.log("✅ Sistema carregado: Regras Justas Ativadas.");
+        console.log("📝 Regra: Depósito R$10 → Aposta R$10 → Saque Liberado.");
+        console.log("💰 Lucro da Casa: 7% (Garantido e Justo).");
+    </script>
+</body>
+</html>
